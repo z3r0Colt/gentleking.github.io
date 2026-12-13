@@ -66,8 +66,8 @@ APP_WEB_PAGE = "sojourner-web.html"
 # llms.txt, so a new release changes these four lines and nothing else. The sizes
 # are the ones the release notes give, for the Windows installer, the Linux .deb,
 # and the Linux AppImage.
-APP_VERSION = "0.4.3"
-APP_SIZE_MB = "594"
+APP_VERSION = "0.5.0"
+APP_SIZE_MB = "595"
 APP_SIZE_DEB_MB = "519"
 APP_SIZE_APPIMAGE_MB = "626"
 
