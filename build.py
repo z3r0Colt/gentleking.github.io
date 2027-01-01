@@ -66,10 +66,10 @@ APP_WEB_PAGE = "sojourner-web.html"
 # llms.txt, so a new release changes these four lines and nothing else. The sizes
 # are the ones the release notes give, for the Windows installer, the Linux .deb,
 # and the Linux AppImage.
-APP_VERSION = "0.5.0"
-APP_SIZE_MB = "595"
-APP_SIZE_DEB_MB = "519"
-APP_SIZE_APPIMAGE_MB = "626"
+APP_VERSION = "0.5.1"
+APP_SIZE_MB = "674"
+APP_SIZE_DEB_MB = "520"
+APP_SIZE_APPIMAGE_MB = "628"
 
 # The web app for the fight against sin. It lives at its own address, and the
 # Fighting Sin page is its home on this site.
@@ -179,7 +179,7 @@ PAGES = [
         ),
         "schema": "ItemPage",
         # The first screen says what it is, for whom, and where to get it.
-        "facts": ["Free", "Phone, tablet, and computer", "Works offline", "No account", "No telemetry"],
+        "facts": ["Free", "Phone, tablet, and computer", "Works offline", "No account", "Notes stay on your device"],
         "head_shot": "sojourner-shot",
         "toc": True,
     },
@@ -1943,7 +1943,7 @@ ORG_DESCRIPTION = (
 # Each line must match something sojourner.html says. No counts here, so a
 # release that changes a number only has to change the page.
 APP_FEATURES = [
-    "Works offline, with no account, no subscription, and no telemetry",
+    "Works offline, with no account and no subscription, and the desktop program sends no telemetry",
     "English Bible translations that are public domain or free to share, among them the King James of 1769 and the Geneva of 1599",
     "The Hebrew Old Testament, five editions of the Greek New Testament, the Septuagint, and the Vulgate",
     "Hebrew and Greek lexicons, an interlinear with the grammar of every word in plain English, word studies, and search by grammar",
