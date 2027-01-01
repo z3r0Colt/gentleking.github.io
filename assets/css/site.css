@@ -2194,20 +2194,6 @@ a[href^="tel:"], a[href^="sms:"] { white-space: nowrap; }
 .feature p { font-size: .96rem; color: var(--ink-soft); margin-bottom: .75em; }
 .feature .feature-more { margin-top: auto; margin-bottom: 1.2rem; padding-top: .2rem; font-family: var(--font-ui); font-size: .85rem; }
 .feature-more a { font-weight: 600; color: var(--gold); }
-.feature-new {
-  display: inline-block;
-  margin-left: .4rem;
-  padding: .1rem .45rem;
-  font-family: var(--font-ui);
-  font-size: .62rem;
-  font-weight: 600;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  vertical-align: .3em;
-  color: var(--gold);
-  border: 1px solid var(--gold-soft);
-  border-radius: var(--radius);
-}
 
 /* --------------------------------------------------------------------------
    28. The home page's ways in
