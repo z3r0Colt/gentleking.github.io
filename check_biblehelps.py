@@ -30,6 +30,18 @@ def main():
         assert content['name'] == book['name'], f'Book name differs at {i + 1}'
         assert [len(ch) for ch in content['chapters']] == book['chapters'], f'Verse counts differ in {book["name"]}'
         assert all(isinstance(v, str) and v.strip() for ch in content['chapters'] for v in ch), f'Empty Scripture in {book["name"]}'
+    # Each guide's layout must cover the whole book in order, and its key verse must be exact KJV.
+    for i, book in enumerate(data['books']):
+        name, chapters = book['name'], json.loads((APP / f'assets/bible/{i + 1:02}.json').read_text())['chapters']
+        assert book['christ'].strip() and book['introText'].strip(), f'Incomplete guide for {name}'
+        starts = [tuple(map(int, re.search(r' (\d+):(\d+)$', o['ref']).groups())) for o in book['outline']]
+        assert starts[0] == (1, 1) and starts == sorted(set(starts)), f'Outline out of order in {name}'
+        assert all(c <= len(chapters) and v <= len(chapters[c - 1]) for c, v in starts), f'Outline reference missing in {name}'
+        chapter, first, last = re.search(r' (\d+):(\d+)(?:–(\d+))?$', book['keyVerse']['ref']).groups()
+        verses = chapters[int(chapter) - 1][int(first) - 1:int(last or first)]
+        expected = ' '.join(re.sub(r'<[^>]+>', '', v).strip() for v in verses)
+        assert book['keyVerse']['text'] == expected, f'Key verse is not exact KJV in {name}'
+        assert all(h.get('title', '').strip() for h in book['helps']), f'Untitled help in {name}'
     for asset in re.findall(r'(?:src|href)="(assets/[^"?#]+)', shell):
         assert (APP / asset).is_file(), f'Missing asset {asset}'
     manifest = json.loads((APP / 'assets/content-integrity.json').read_text())
