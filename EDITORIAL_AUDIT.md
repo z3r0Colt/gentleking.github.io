@@ -1281,3 +1281,11 @@ Final local verification after the citation and reading-order adjustments: the b
 All 66 book guides were compared with the author's original Bible Reading Helps manuscript. Introductions had been cut from about 140 words to about 37, and most books had lost several helps. Each guide now has a fuller introduction, a key verse, a linked outline, a paragraph on Christ, and new helps on hard passages. There are 967 helps, up from 621, and every help has a title. Earlier doctrinal corrections were kept where they differ from the manuscript, including exclusive psalmody and the Sermon on the Mount.
 
 Scripture quotations and references in the new text were checked by script against the KJV files. Westminster citations were checked against the original texts in the companion. Five existing helps had small wording fixes. Links written as "First John" had opened the Gospel of John, and that is corrected. The further studies, lessons, doctrine pages and catechism course were not revised in this batch.
+
+## Doctrine depth and small corrections, January 2027
+
+Every authored page was read for padding and thin teaching. This batch deepens `doctrine-last-things.html`, `doctrine-god-and-trinity.html`, and `doctrine-doctrines-of-grace.html`. The original section IDs remain. Every KJV and Westminster quotation in the three new drafts was compared by script with the KJV files and the original texts in the companion. The statement of the author's amillennial view was kept as it stood.
+
+Small corrections were made in the Scripture, Why Doctrine, God, Bible, Doubts, Homosexuality, Tattoos, Parenting, Arminianism, Marriage, Media, and Death pages. These were awkward contractions, contractions inside words drawn from the KJV, a punctuation error, and one unclear warning. Trimming of repeated material in the long guides, and the other thin doctrine pages, have not been done yet.
+
+The build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, and both JavaScript syntax checks pass. The browser smoke test passed for 125 routes at three widths, before one last sentence change in the End Times introduction. verify_quoted_text.py reports the three deepened doctrine pages because quotation blocks were added to them, and no other page.
