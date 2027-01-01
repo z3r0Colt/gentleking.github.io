@@ -1301,3 +1301,9 @@ The build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, a
 `apologetics-hell.html` now answers the claim that the lost cease to exist and the question of those who never heard, and it carries the reader on to Christ's work. `assurance-kept.html` now opens with the answer, explains perseverance and what it rests on, and treats the warning passages, serious falls, and the means of grace. Original section IDs remain. Quotations were compared by script with the KJV files and the original Westminster texts in the companion.
 
 The build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, both JavaScript syntax checks, and the browser smoke test at three widths pass. verify_quoted_text.py flags only these two pages, because their quotation blocks changed.
+
+## Spanking and Ten Commandments guides, January 2027
+
+`guide-spanking.html` now says plainly that Scripture commends physical correction, explains what the rod passages do and don't say, and sets firm limits against anger and injury. It reports the American Academy of Pediatrics position, checked on its own page, and keeps the help for a harmed child. `guide-ten-commandments.html` explained all ten twice. Each commandment now has one section that opens with its text. Original section IDs still resolve. The full duty of 1 Corinthians 7:3-5 remains.
+
+The build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, and both JavaScript syntax checks pass. The browser smoke test passes at all three widths on the final pages. Earlier runs at 768 failed twice in four on one Foundations check, which can look for the article pager before the course menu has loaded. Slowing the menu file reproduced it, and the pager was always hidden once the menu appeared. The files in that check match main, and the test itself is unchanged. verify_quoted_text.py flags only these two guides, because their quotation blocks changed.
