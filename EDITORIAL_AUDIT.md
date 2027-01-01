@@ -1295,3 +1295,9 @@ The build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, a
 This batch deepens `doctrine-five-solas.html`, `doctrine-covenant.html`, `doctrine-christ-mediator.html`, and `doctrine-law-and-gospel.html`. Original section IDs remain. Quotations were compared by script with the KJV files and the original Westminster texts in the companion. The excerpt from WCF 7.3 on the covenant page now follows the wording at thewestminsterstandard.org. The Hell objection page, the perseverance page, the Spanking guide, and trimming of the long guides remain.
 
 The build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, and both JavaScript syntax checks pass. The browser smoke test passed for 125 routes at three widths, before two last wording changes on the covenant page. verify_quoted_text.py flags only the four deepened pages, because their quotation blocks changed.
+
+## Hell and perseverance pages, January 2027
+
+`apologetics-hell.html` now answers the claim that the lost cease to exist and the question of those who never heard, and it carries the reader on to Christ's work. `assurance-kept.html` now opens with the answer, explains perseverance and what it rests on, and treats the warning passages, serious falls, and the means of grace. Original section IDs remain. Quotations were compared by script with the KJV files and the original Westminster texts in the companion.
+
+The build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, both JavaScript syntax checks, and the browser smoke test at three widths pass. verify_quoted_text.py flags only these two pages, because their quotation blocks changed.
