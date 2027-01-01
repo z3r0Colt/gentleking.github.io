@@ -1289,3 +1289,9 @@ Every authored page was read for padding and thin teaching. This batch deepens `
 Small corrections were made in the Scripture, Why Doctrine, God, Bible, Doubts, Homosexuality, Tattoos, Parenting, Arminianism, Marriage, Media, and Death pages. These were awkward contractions, contractions inside words drawn from the KJV, a punctuation error, and one unclear warning. Trimming of repeated material in the long guides, and the other thin doctrine pages, have not been done yet.
 
 The build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, and both JavaScript syntax checks pass. The browser smoke test passed for 125 routes at three widths, before one last sentence change in the End Times introduction. verify_quoted_text.py reports the three deepened doctrine pages because quotation blocks were added to them, and no other page.
+
+## Doctrine depth, second batch, January 2027
+
+This batch deepens `doctrine-five-solas.html`, `doctrine-covenant.html`, `doctrine-christ-mediator.html`, and `doctrine-law-and-gospel.html`. Original section IDs remain. Quotations were compared by script with the KJV files and the original Westminster texts in the companion. The excerpt from WCF 7.3 on the covenant page now follows the wording at thewestminsterstandard.org. The Hell objection page, the perseverance page, the Spanking guide, and trimming of the long guides remain.
+
+The build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, and both JavaScript syntax checks pass. The browser smoke test passed for 125 routes at three widths, before two last wording changes on the covenant page. verify_quoted_text.py flags only the four deepened pages, because their quotation blocks changed.
