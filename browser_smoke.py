@@ -144,6 +144,8 @@ def main():
         page.locator(".course-navigation").first.wait_for()
         page.locator('.course-navigation a[rel="next"]').first.click()
         page.wait_for_url("**/doctrine-justification.html?course=foundations&lesson=7")
+        # The pager is hidden once the course menu has loaded.
+        page.locator(".course-navigation").first.wait_for()
         check(not page.locator(".pager").is_visible(), "Generic article navigation competes with the course")
         page.locator('.source-ref[href="westminster-confession.html#chapter-11-paragraph-1"]').first.click()
         page.wait_for_url("**/westminster-confession.html#chapter-11-paragraph-1")
