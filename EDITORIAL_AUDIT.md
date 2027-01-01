@@ -1275,3 +1275,9 @@ The build and ten post-build commands pass, including quotation integrity, nativ
 Prior Guides placement PR 97 source e6cb23da7ad06dd585b0a7524621b6f055db8ff1 passed build 42066036569 and browser 42066036542. Merge 304ab29aa265d96566d25202a49efd588c2b75ea passed main build 42066365763. Generated f42478b808112b9e25cf55bbe6ff1ae1d3d845ad completed final Pages deployment 42066422222 successfully after the superseded merge-commit run cleared. Actual live phone and desktop checks confirmed that About these guides precedes the finder and opens correctly.
 
 Final local verification after the citation and reading-order adjustments: the build and all ten post-build commands passed again, and the second complete 125-route, three-width Chromium run passed. The focused section/search/native-reference checks were rerun against the final generated pages. No assertion or validation step was removed or weakened.
+
+## Bible Reading Helps book guides, January 2027
+
+All 66 book guides were compared with the author's original Bible Reading Helps manuscript. Introductions had been cut from about 140 words to about 37, and most books had lost several helps. Each guide now has a fuller introduction, a key verse, a linked outline, a paragraph on Christ, and new helps on hard passages. There are 967 helps, up from 621, and every help has a title. Earlier doctrinal corrections were kept where they differ from the manuscript, including exclusive psalmody and the Sermon on the Mount.
+
+Scripture quotations and references in the new text were checked by script against the KJV files. Westminster citations were checked against the original texts in the companion. Five existing helps had small wording fixes. Links written as "First John" had opened the Gospel of John, and that is corrected. The further studies, lessons, doctrine pages and catechism course were not revised in this batch.

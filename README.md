@@ -295,6 +295,12 @@ teaching. The 66 files under `assets/bible/` preserve the supplied KJV text.
 Only the Bible book being opened is downloaded. Verse counts in the shell
 allow reference links to be checked before that book loads.
 
+Each book guide has a fuller introduction (`intro` and `introText`), a `keyVerse`,
+an `outline`, a `christ` paragraph, and titled `helps`. Helps marked `more` appear
+under "Questions and hard places." Add new helps at the end of a book's list,
+because shared links use the help's number. `check_biblehelps.py` checks that
+each key verse is exact KJV and that each outline runs in order.
+
 The companion saves reading progress and settings in browser storage, using
 the original `brh-v2` key. It does not require an account. No service worker
 or full offline download is installed. Keep cache-version strings current
