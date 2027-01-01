@@ -262,6 +262,8 @@ sell it and please do not alter it.
 ## Finding teaching and guides
 
 The main menu begins with `start-here.html`, `help.html`, and `learn.html`.
+The Gospel is the one filled button in the header at every width. Search is an
+icon beside it, and on a phone it becomes a row in the menu.
 Assurance has its own entrance at `assurance.html`. Doctrine is an overview
 linking to individual subjects, with old section addresses redirected by `MOVED`.
 

@@ -572,112 +572,48 @@ blockquote { margin: 2rem 0; }
 }
 .brand:hover .brand-name { color: var(--gold); }
 
-.nav { display: flex; align-items: center; gap: .1rem; }
-.nav a {
-  padding: .5rem .55rem;
-  font-family: var(--font-ui);
-  font-size: .85rem;
-  color: var(--ink-soft);
-  text-decoration: none;
-  border-radius: var(--radius);
-  white-space: nowrap;
-  transition: color .18s var(--ease);
-}
-.nav a:hover { color: var(--ink); }
-.nav a[aria-current="page"] { color: var(--ink); font-weight: 600; }
-
-.nav-tools { display: flex; align-items: center; gap: .3rem; }
-
-.icon-btn {
-  display: grid;
-  place-items: center;
-  width: 2.3rem;
-  height: 2.3rem;
-  padding: 0;
-  color: var(--ink-soft);
-  background: transparent;
-  border: 1px solid transparent;
-  border-radius: var(--radius);
-  cursor: pointer;
-  transition: all .18s var(--ease);
-}
-.icon-btn:hover { color: var(--gold); border-color: var(--rule); }
-.icon-btn svg { width: 1.05rem; height: 1.05rem; }
-
-.theme-toggle .moon { display: none; }
-:root[data-theme="dark"] .theme-toggle .moon { display: block; }
-:root[data-theme="dark"] .theme-toggle .sun { display: none; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .theme-toggle .moon { display: block; }
-  :root:not([data-theme="light"]) .theme-toggle .sun { display: none; }
-}
-
-.nav-toggle { display: none; }
-
-@media (max-width: 64rem) {
-  .nav-toggle { display: grid; }
-  .nav {
-    position: fixed;
-    inset: 4.4rem 0 auto;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0;
-    padding: .6rem var(--gutter) 1.4rem;
-    background: var(--paper);
-    border-bottom: 1px solid var(--rule);
-    box-shadow: var(--shadow);
-    transform: translateY(-8px);
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity .2s var(--ease), transform .2s var(--ease), visibility .2s;
-  }
-  .nav[data-open="true"] { transform: none; opacity: 1; visibility: visible; }
-  /* A phone on its side is short. Let the open menu scroll instead of
-     running off the bottom of the screen. */
-  .nav {
-    max-height: calc(100vh - 4.4rem);
-    max-height: calc(100dvh - 4.4rem);
-    overflow-y: auto;
-    overscroll-behavior: contain;
-  }
-  .nav a {
-    padding: .85rem .2rem;
-    font-size: 1rem;
-    border-bottom: 1px solid var(--rule);
-  }
-  .nav a:last-of-type { border-bottom: 0; }
-}
-
-/* The light and dark switch as a row in the menu shows only on a phone. */
-.menu-theme { display: none; }
-
-/* The ministry's pages run along the row, and the two apps sit at its end
-   under Tools, a small menu. Its button reads like the links beside it, and
-   the list drops below it on a wide screen. Without script there is no menu to
-   open, so the two apps simply stand in the row. */
-.nav a[aria-current="true"] { color: var(--ink); font-weight: 600; }
-
-.nav-group { position: relative; }
+/* One row, one look. Every page link and the Tools button share a size, a
+   color, and a gold line beneath for the page you are on. The Gospel is the one
+   filled button, and search and the light switch are plain icons. */
+.nav { display: flex; align-items: center; gap: .15rem; }
+.nav > a,
 .nav-group-btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: .4rem;
-  padding: .5rem .55rem;
+  min-height: 44px;
+  padding: .5rem .75rem;
   font-family: var(--font-ui);
-  font-size: .85rem;
-  line-height: inherit;
+  font-size: .94rem;
+  font-weight: 500;
+  line-height: 1.2;
   color: var(--ink-soft);
+  text-decoration: none;
+  white-space: nowrap;
   background: none;
-  border: 1px solid var(--rule-strong);
+  border: 0;
   border-radius: var(--radius);
-  margin-left: .45rem;
-  padding-inline: .75rem .65rem;
-  cursor: pointer;
-  transition: color .18s var(--ease), border-color .18s var(--ease), background-color .18s var(--ease);
+  transition: color .18s var(--ease), background-color .18s var(--ease);
 }
+.nav-group-btn { gap: .45rem; cursor: pointer; }
+.nav > a:hover,
 .nav-group-btn:hover,
-.nav-group-btn[aria-expanded="true"] { color: var(--ink); border-color: var(--gold); background: var(--gold-wash); }
-.nav-group-btn.is-current { color: var(--ink); font-weight: 600; border-color: var(--gold-soft); }
+.nav-group-btn[aria-expanded="true"] { color: var(--ink); background: var(--gold-wash); }
+.nav > a[aria-current],
+.nav-group-btn.is-current { color: var(--ink); }
+.nav > a::after,
+.nav-group-btn::after {
+  content: "";
+  position: absolute;
+  inset: auto .75rem .3rem;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform .18s var(--ease);
+}
+.nav > a[aria-current]::after,
+.nav-group-btn.is-current::after { transform: none; }
+
 /* A small chevron, drawn with two borders so it takes the text's color. */
 .nav-group-caret {
   width: .38rem;
@@ -690,68 +626,141 @@ blockquote { margin: 2rem 0; }
 }
 .nav-group-btn[aria-expanded="true"] .nav-group-caret { transform: rotate(225deg); margin-top: .2rem; }
 
+/* Tools drops a small list of the apps below its button. */
+.nav-group { position: relative; }
 .nav-group-list {
   list-style: none;
   margin: 0;
-  padding: .4rem;
+  padding: .45rem;
   position: absolute;
   right: 0;
-  top: calc(100% + .45rem);
+  top: calc(100% + .5rem);
   z-index: 45;
-  min-width: 17rem;
+  min-width: 19rem;
   background: var(--paper-raised);
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
+  border: 1px solid var(--rule-strong);
+  border-radius: 6px;
   box-shadow: var(--shadow-lift);
 }
 .js .nav-group-btn[aria-expanded="false"] + .nav-group-list { display: none; }
-.nav .nav-group-list a {
+.nav-group-list a {
   display: grid;
-  grid-template-columns: 1.15rem minmax(0, 1fr);
-  column-gap: .7rem;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  column-gap: .8rem;
   align-items: center;
   padding: .6rem .7rem;
-  white-space: normal;
+  font-family: var(--font-ui);
+  font-size: .94rem;
+  line-height: 1.35;
   color: var(--ink);
+  text-decoration: none;
+  border-radius: var(--radius);
 }
-.nav .nav-group-list a:hover { background: var(--gold-wash); color: var(--ink); }
-.nav .nav-group-list a[aria-current="page"] { background: var(--gold-wash); }
-.nav-group-list svg,
-.nav-group-list img { grid-row: 1 / span 2; width: 1.15rem; height: 1.15rem; }
-.nav-group-list svg { color: var(--gold); }
-.nav-group-list img { border-radius: 22%; }
+.nav-group-list a:hover,
+.nav-group-list a[aria-current="page"] { background: var(--gold-wash); color: var(--ink); }
+.nav-group-list img { grid-row: 1 / span 2; width: 2rem; height: 2rem; border-radius: 22%; }
 .nav-tool-name { font-weight: 600; }
-.nav-tool-note { grid-column: 2; font-size: .78rem; color: var(--ink-faint); }
+.nav-tool-note { grid-column: 2; font-size: .82rem; color: var(--ink-faint); }
 
-/* With no script, nothing opens the menu, so the two apps stand in the row. */
-html:not(.js) .nav-group-btn { display: none; }
-html:not(.js) .nav-group-list { position: static; display: flex; min-width: 0; padding: 0; background: none; border: 0; box-shadow: none; }
-html:not(.js) .nav .nav-group-list a { display: inline-flex; gap: .4rem; }
-html:not(.js) .nav-tool-note { display: none; }
+/* With no script, hovering or focusing Tools opens its list on a wide screen. */
+@media (min-width: 64.01rem) {
+  html:not(.js) .nav-group:not(:hover):not(:focus-within) .nav-group-list { display: none; }
+  html:not(.js) .nav-group-list { top: 100%; }
+}
 
-/* On a phone the gospel keeps a link of its own beside the menu button. */
-.header-gospel { display: none; }
+/* The right end of the header. */
+.nav-tools { display: flex; align-items: center; gap: .15rem; }
+.icon-btn {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--ink-soft);
+  background: none;
+  border: 0;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: color .18s var(--ease), background-color .18s var(--ease);
+}
+.icon-btn:hover { color: var(--ink); background: var(--gold-wash); }
+.icon-btn[aria-current="page"] { color: var(--gold); }
+.icon-btn svg { width: 1.25rem; height: 1.25rem; }
 
+.header-gospel {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-left: .5rem;
+  padding: 0 1.1rem;
+  font-family: var(--font-ui);
+  font-size: .94rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--paper);
+  white-space: nowrap;
+  text-decoration: none;
+  background: var(--gold);
+  border-radius: var(--radius);
+  transition: background-color .18s var(--ease);
+}
+.header-gospel:hover { color: var(--paper); background: var(--ink); }
+
+.theme-toggle .moon { display: none; }
+:root[data-theme="dark"] .theme-toggle .moon { display: block; }
+:root[data-theme="dark"] .theme-toggle .sun { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle .moon { display: block; }
+  :root:not([data-theme="light"]) .theme-toggle .sun { display: none; }
+}
+
+/* These belong to the phone. Search has an icon and the light switch has a
+   button wherever there is room, so neither needs a row in the menu. */
+.nav-toggle,
+.menu-theme,
+.nav > .nav-search { display: none; }
+
+/* Below this width the pages fold into a menu under the header. */
 @media (max-width: 64rem) {
-  .header-gospel {
-    display: inline-flex;
-    align-items: center;
-    height: 2.3rem;
-    padding: 0 .85rem;
-    font-family: var(--font-ui);
-    font-size: .85rem;
-    line-height: 1;
-    color: var(--ink);
-    white-space: nowrap;
-    text-decoration: none;
-    border: 1px solid var(--rule-strong);
-    border-radius: var(--radius);
-    transition: color .18s var(--ease), border-color .18s var(--ease), background-color .18s var(--ease);
+  .nav-toggle { display: grid; }
+  .nav-toggle .close { display: none; }
+  .nav-toggle[aria-expanded="true"] .close { display: block; }
+  .nav-toggle[aria-expanded="true"] .open { display: none; }
+  .nav {
+    position: fixed;
+    inset: 4.4rem 0 auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: .4rem var(--gutter) 1.4rem;
+    background: var(--paper);
+    border-block: 1px solid var(--rule);
+    box-shadow: var(--shadow-lift);
+    transform: translateY(-8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .2s var(--ease), transform .2s var(--ease), visibility .2s;
+    /* A phone on its side is short. Let the open menu scroll instead of
+       running off the bottom of the screen. */
+    max-height: calc(100vh - 4.4rem);
+    max-height: calc(100dvh - 4.4rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
-  .header-gospel:hover { color: var(--ink); border-color: var(--gold); background: var(--gold-wash); }
-  .header-gospel[aria-current="page"] { border-color: var(--gold-soft); background: var(--gold-wash); }
+  .nav[data-open="true"] { transform: none; opacity: 1; visibility: visible; }
+  .nav > a {
+    min-height: 3.25rem;
+    padding: .6rem .8rem;
+    font-size: 1.08rem;
+    color: var(--ink);
+    border-bottom: 1px solid var(--rule);
+    border-radius: 0;
+  }
+  .nav > a[aria-current] { font-weight: 600; }
+  /* The gold line stands at the side of a row instead of beneath it. */
+  .nav > a::after { inset: .8rem auto .8rem 0; width: 3px; height: auto; transform: scaleY(0); }
 
-  /* In the menu Tools is a heading over two plain rows, always open. */
+  /* In the menu Tools is a heading over plain rows, always open. */
   .nav-group-btn { display: none; }
   .nav-group-list,
   .js .nav-group-btn[aria-expanded="false"] + .nav-group-list {
@@ -761,51 +770,54 @@ html:not(.js) .nav-tool-note { display: none; }
     padding: 0;
     background: none;
     border: 0;
-    border-top: 1px solid var(--rule);
     box-shadow: none;
   }
   .nav-group-list::before {
     content: "Tools";
     display: block;
-    padding: 1rem .2rem .2rem;
+    padding: 1.2rem .8rem .4rem;
     font-family: var(--font-ui);
-    font-size: .7rem;
+    font-size: .75rem;
     font-weight: 600;
     letter-spacing: .15em;
     text-transform: uppercase;
     color: var(--gold);
   }
-  .nav .nav-group-list a { padding: .75rem .2rem; font-size: 1rem; border-bottom: 1px solid var(--rule); }
-  .nav .nav-group-list li:last-child a { border-bottom: 0; }
-  .nav .nav-group-list a:hover { background: none; }
-  .nav .nav-group-list a[aria-current="page"] { background: none; font-weight: 600; }
-  .nav-tool-note { font-size: .82rem; }
+  .nav-group-list a { padding: .6rem .8rem; font-size: 1.02rem; }
+  .nav-tool-note { font-size: .86rem; }
+}
+/* On a tablet the four tools sit two by two. */
+@media (min-width: 40.01rem) and (max-width: 64rem) {
+  .nav-group-list,
+  .js .nav-group-btn[aria-expanded="false"] + .nav-group-list { display: grid; grid-template-columns: 1fr 1fr; }
+  .nav-group-list::before { grid-column: 1 / -1; }
 }
 
 /* A phone held upright has room beside the name of the site for the gospel
-   link or for the light and dark switch, not for both. The gospel stays, and
-   the switch moves to the foot of the menu, where it reads as words. */
+   and the menu. Search and the light switch move into the menu, where they
+   read as words. */
 @media (max-width: 32rem) {
-  .nav-tools { gap: .2rem; }
-  .theme-toggle { display: none; }
+  .theme-toggle,
+  .header-search { display: none; }
+  .nav > .nav-search { display: inline-flex; }
   .menu-theme {
     display: flex;
     align-items: center;
     width: 100%;
-    padding: .85rem .2rem;
+    min-height: 3.25rem;
+    margin-top: .6rem;
+    padding: .6rem .8rem;
     font-family: var(--font-ui);
-    font-size: 1rem;
-    line-height: inherit;
-    color: var(--ink-soft);
+    font-size: 1.02rem;
+    color: var(--ink);
     text-align: left;
     background: none;
     border: 0;
     border-top: 1px solid var(--rule);
     cursor: pointer;
   }
-  .menu-theme:hover { color: var(--ink); }
-  .menu-theme > span { display: inline-flex; align-items: center; gap: .65rem; }
-  .menu-theme svg { width: 1.05rem; height: 1.05rem; color: var(--gold); }
+  .menu-theme > span { display: inline-flex; align-items: center; gap: .8rem; }
+  .menu-theme svg { width: 1.25rem; height: 1.25rem; margin-inline: .375rem; color: var(--gold); }
   .menu-theme > .menu-theme-light { display: none; }
   :root[data-theme="dark"] .menu-theme > .menu-theme-dark { display: none; }
   :root[data-theme="dark"] .menu-theme > .menu-theme-light { display: inline-flex; }
@@ -816,10 +828,10 @@ html:not(.js) .nav-tool-note { display: none; }
 }
 /* Narrower still, everything in the header draws in closer. */
 @media (max-width: 24rem) {
-  .site-header .wrap { gap: .5rem; }
-  .brand { gap: .45rem; }
-  .brand-name { font-size: 1.1rem; }
-  .header-gospel { padding-inline: .6rem; font-size: .8rem; }
+  .site-header .wrap { gap: .4rem; }
+  .brand { gap: .4rem; }
+  .brand-name { font-size: 1.08rem; }
+  .header-gospel { margin-left: 0; padding-inline: .8rem; font-size: .88rem; }
 }
 
 /* --------------------------------------------------------------------------
@@ -2282,14 +2294,13 @@ a:hover { text-decoration-thickness: 2px; }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--link); outline-offset: 4px; }
 main :is(p:not(.card-go), dd, figcaption, blockquote, .steps li, ul:not([class]) li, ol:not([class]) li) a:not([class]) { color: var(--link); text-decoration-color: currentColor; }
 .card-go a, .feature-more a, .crumbs a, .footer-links a, .footer-base a, .toc a, .related-reading a, .search-result h2 a { color: var(--link); text-decoration: underline; text-decoration-color: currentColor; text-underline-offset: .2em; text-decoration-thickness: 1.5px; }
-.nav > a { text-decoration: underline; text-underline-offset: .3em; min-height: 44px; display: inline-flex; align-items: center; }
 .footer-links a, .footer-base a { display: inline-block; padding-block: .45rem; }
 .btn { min-height: 44px; justify-content: center; border: 2px solid var(--link); background: var(--paper-raised); color: var(--link); font-weight: 650; text-decoration: none; position: relative; }
 .btn:hover { border-color: var(--link); color: var(--link); background: var(--gold-wash); }
 .btn-primary { background: var(--link); color: var(--paper); }
 .btn-primary:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-.icon-btn, .to-top { min-width: 44px; min-height: 44px; border: 1px solid var(--rule-strong); background: var(--paper-raised); }
-.nav-group-btn, .toc-toggle { min-height: 44px; border: 1px solid var(--link); border-radius: var(--radius); padding: .65rem .8rem; color: var(--link); background: var(--paper-raised); font-weight: 600; cursor: pointer; }
+.to-top { min-width: 44px; min-height: 44px; border: 1px solid var(--rule-strong); background: var(--paper-raised); }
+.toc-toggle { min-height: 44px; border: 1px solid var(--link); border-radius: var(--radius); padding: .65rem .8rem; color: var(--link); background: var(--paper-raised); font-weight: 600; cursor: pointer; }
 .card-link { display: flex; flex-direction: column; color: var(--ink); text-decoration: none; border: 2px solid var(--rule-strong); box-shadow: var(--shadow); cursor: pointer; }
 .card-link:hover { color: var(--ink); border-color: var(--link); background: var(--gold-wash); }
 .card-link:focus-visible { outline: 3px solid var(--link); outline-offset: 4px; }
@@ -2299,11 +2310,9 @@ main :is(p:not(.card-go), dd, figcaption, blockquote, .steps li, ul:not([class])
 .card-link .card-go .card-action::after { content: ' →'; text-decoration: none; }
 .paths a { border: 2px solid var(--rule-strong); }
 @media print { a { color: #000; } }
-.menu-theme, .lib-clear, .lib-forget { min-height: 44px; padding: .6rem .85rem; color: var(--link); background: var(--paper-raised); border: 1px solid var(--link); border-radius: var(--radius); cursor: pointer; }
+.lib-clear, .lib-forget { min-height: 44px; padding: .6rem .85rem; color: var(--link); background: var(--paper-raised); border: 1px solid var(--link); border-radius: var(--radius); cursor: pointer; }
 .lib-topic, .lib-tag { min-height: 44px; border-color: var(--link); }
-.header-gospel { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border-color: var(--link); background: var(--paper-raised); color: var(--link); font-weight: 600; }
 .footer-links a { min-height: 44px; display: inline-flex; align-items: center; }
-@media (max-width: 24rem) { .site-header .wrap { gap: .4rem; } .brand { gap: .3rem; } .brand-name { font-size: 1rem; } .brand svg { width: 1.25rem; height: 1.25rem; } }
 
 /* Scripture and original Westminster source links are visible but quiet. */
 a.source-ref { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; text-decoration-color: var(--gold); }

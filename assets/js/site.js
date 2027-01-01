@@ -80,6 +80,9 @@
         navToggle.focus();
       }
     });
+    doc.addEventListener('click', function (event) {
+      if (!nav.contains(event.target) && !navToggle.contains(event.target)) { closeNav(); }
+    });
     window.addEventListener('resize', function () {
       if (window.innerWidth > 1024) { closeNav(); }
     });

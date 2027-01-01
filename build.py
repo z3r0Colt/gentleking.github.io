@@ -116,11 +116,10 @@ SCRIPTURE_NOTICE = (
 
 COPYRIGHT_YEAR = "2026"
 
-# The ministry's own pages come first, with the gospel at the head of them. The
-# two apps are tools of the ministry, so they sit together at the end of the row
-# under Tools, a small menu that opens on a click. On a phone every page folds
-# into the menu, and the header keeps one link of its own beside the menu
-# button, the gospel. The row fits on one line from 1025px. Another item needs
+# The ministry's own pages come first, then the apps under Tools, a small menu
+# that opens on a click. The gospel is a button at the end of the header at every
+# width. Search is an icon beside it, and on a phone it becomes a row in the menu
+# with the rest of the pages. The row fits on one line from 1025px. Another item needs
 # the 64rem breakpoint in site.css and the 1024 in site.js raised, or belongs in
 # the footer.
 NAV = [
@@ -1445,13 +1444,11 @@ MORTIFY_ICON = (
     '<img src="assets/img/mortify-icon-64.png" width="64" height="64" alt="" decoding="async">'
 )
 
-# On a phone every page folds into the menu, so the gospel keeps a link of its
-# own beside the menu button. On a wide screen site.css hides it, since the row
-# of pages already holds it.
+# The gospel has the one filled button in the header, at every width.
 HEADER_GOSPEL = '<a class="header-gospel" href="gospel.html"{current}>The Gospel</a>'
 
-# The two apps under Tools. With script the list opens from its button, and
-# without it the list simply shows.
+# The apps under Tools. With script the list opens from its button, and without
+# it the list opens on hover or focus.
 NAV_TOOLS = """      <div class="nav-group">
         <button class="nav-group-btn{current}" type="button" aria-expanded="false" aria-controls="nav-tools">Tools<span class="nav-group-caret" aria-hidden="true"></span></button>
         <ul class="nav-group-list" id="nav-tools" aria-label="Tools">
@@ -1524,13 +1521,17 @@ HEADER = """<header class="site-header">
 {menu_theme}
     </nav>
     <div class="nav-tools">
-      {header_gospel}
+      <a class="icon-btn header-search" href="search.html" aria-label="Search"{search_current}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      </a>
       <button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark">
         <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       </button>
+      {header_gospel}
       <button class="icon-btn nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        <svg class="open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
   </div>
@@ -2302,7 +2303,10 @@ def mark(href, current):
 
 
 def nav_links(current):
-    return "\n".join(f'      <a href="{href}"{mark(href, current)}>{label}</a>' for href, label in NAV)
+    return "\n".join(
+        f'      <a{" class=\"nav-search\"" if href == "search.html" else ""} href="{href}"{mark(href, current)}>{label}</a>'
+        for href, label in NAV
+    )
 
 
 def nav_tools(current):
@@ -2780,6 +2784,7 @@ def build_page(page, dates):
             robots="noindex" if page.get("hidden") else "max-image-preview:large",
         ),
         render(HEADER, mark=MARK_SVG, nav_links=nav_links(page["file"]),
+               search_current=mark("search.html", page["file"]),
                nav_tools=nav_tools(page["file"]), menu_theme=MENU_THEME,
                header_gospel=header_gospel(page["file"])),
     ]
