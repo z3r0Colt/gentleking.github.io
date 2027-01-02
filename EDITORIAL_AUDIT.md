@@ -1377,3 +1377,9 @@ All checks pass except verify_quoted_text.py, which flags the page because quota
 `comfort-anxiety.html` keeps its medical guidance and now gives someone in a panic attack a direct link to the immediate steps. New sections cover how to pray when afraid, what God has and hasn't promised, sleepless nights, and helping someone else. It says plainly that Christ tells his disciples not to worry, without treating every frightening symptom as sin. Readers afraid of a real threat are sent to the Safety page. The guidance on avoidance, treatment, and 988 was checked against the two National Institute of Mental Health guides linked on the page. Every quotation was compared by script with the KJV files.
 
 All checks pass except verify_quoted_text.py, which flags the page because two quotation blocks were added.
+
+## Endings on five more objection pages, January 2027
+
+The pages on God's existence, the Bible, evil, hell, and the resurrection no longer share the same three-step ending. Each closes on its own subject, and the rest of each page is unchanged. The page on evil ends by speaking to a reader who is grieving and links to the Comfort and Safety pages. Every quotation was compared by script with the KJV files.
+
+All checks pass, including verify_quoted_text.py and the browser smoke test at three widths.
