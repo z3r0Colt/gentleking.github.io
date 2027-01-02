@@ -1365,3 +1365,9 @@ Chapters 3 and 4 of the Confession now have their own pages, `doctrine-gods-decr
 Three historical statements were added and checked against published sources: the 1096 attacks on Jewish communities by crusaders, the 1800 Reformed Presbyterian ruling against slaveholders, and the share of Christians in Africa, Asia, and Latin America (Pew, 61 percent in the Global South in 2010). Every quotation was compared by script with the KJV files.
 
 All checks pass except verify_quoted_text.py, which flags the four pages because new quotation blocks were added. Every earlier block is still there.
+
+## The Church and Worship, January 2027
+
+`doctrine-church-and-worship.html` was one unbroken section of about 500 words. It now has six sections covering the visible and invisible church, whether a Christian needs the church, the means of grace, Christ's government, worship, and the church's imperfection and hope. The Shorter Catechism 88 quotation was corrected to the punctuation and capitals of the original text. Every quotation was compared by script with the KJV files and the 1647 Westminster texts.
+
+All checks pass except verify_quoted_text.py, which flags the page because quotation blocks were added and one was corrected.
