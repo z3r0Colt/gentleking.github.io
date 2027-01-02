@@ -24,6 +24,8 @@ def main():
     main_gospel = (ROOT / 'content/gospel.html').read_text()
     assert all(paragraph in main_gospel for paragraph in core_paragraphs), 'Main and companion gospel wording has drifted'
     assert data['metadata']['gospelCall'] in main_gospel, 'Gospel invitations have drifted'
+    # The companion escapes these two strings, so an HTML entity would show as code.
+    assert not re.search(r'&#?\w+;', data['metadata']['gospelCall'] + data['metadata']['gospelSummary']), 'Gospel invitation or summary has an HTML entity'
     assert data['metadata']['gospelSummary'] in (ROOT / 'gospel.html').read_text(), 'Gospel summaries have drifted'
     for i, book in enumerate(metadata):
         content = json.loads((APP / f'assets/bible/{i + 1:02}.json').read_text())
