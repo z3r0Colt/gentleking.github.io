@@ -1347,3 +1347,9 @@ Both pages and the new guide pass the build, check.py, check_biblehelps.py, audi
 `content/gospel.html` was rewritten for a reader who may never have been to church. Each truth is explained once, God's pronouns are lower case as on most of the site, and the page now ends with the call to come. Every quotation block was kept except Romans 5:1, which is quoted in a sentence. The paragraph on elect infants was left to `comfort-death-of-a-child.html`. The gospel section of `biblehelps/assets/content.json` was rebuilt from the same paragraphs, and it now includes the teaching on God's wrath. The content hash and cache versions were updated with it.
 
 The companion showed an HTML entity as code in its invitation box. The wording was changed, and check_biblehelps.py now fails if that happens again. All checks pass, and verify_quoted_text.py flags the page for the removed Romans 5:1 block.
+
+## Effectual Calling and Saving Faith, January 2027
+
+Chapters 10 and 14 of the Confession had no page of their own. `doctrine-effectual-calling.html` and `doctrine-saving-faith.html` are new, and the doctrine index, the Westminster Study Center, and the Doctrines of Grace page link to them. Every quotation was compared by script with the KJV files and the original Westminster texts.
+
+All checks pass, including the browser smoke test at three widths.
