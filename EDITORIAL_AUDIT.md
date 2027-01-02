@@ -1391,3 +1391,13 @@ All checks pass, including verify_quoted_text.py and the browser smoke test at t
 - Two links, on `apologetics-morality.html` and `doctrine-gods-decree.html`, now carry the titles of the pages they open.
 
 All checks pass, including the browser smoke test at three widths.
+
+## Quotation audit, January 2027
+
+Every blockquote and every inline Scripture or Westminster reference in `content/`, the copy in `build.py`, and the quotations in `biblehelps/assets/content.json` were compared by script with the site's King James text and its 1647 Westminster text. Lines that came close to their cited text without matching it were then read in context. The King James text was first checked against two independent copies, and the Westminster text against thewestminsterstandard.org.
+
+- Changed words in Westminster quotations are corrected. Confession 7.3 on `gospel.html` and `resources.html` read "offereth" where the source reads "offered", and the Gospel page also read "eternal life" where the source reads "life". Confession 13.1 on `struggle.html` had an added "once". Smaller wording slips are fixed on the heresy, homosexuality, media, and mediator pages.
+- Inline Scripture that reworded the King James while sounding like it now gives the King James words. This covers 2 Peter 1:21, Psalm 37:24, Mark 15:23, Proverbs 31:5, Romans 5:19, 1 John 3:3, 1 John 5:3, Titus 2:12, 1 Corinthians 15:3, Hebrews 2:14, Luke 2:51, Genesis 2:24, Genesis 1:28, 1 Peter 2:23, and Acts 2:23.
+- Punctuation and capitals in Westminster blockquotes follow the source, and partial quotations are now marked "From".
+- Plain modern paraphrase that doesn't read as a quotation was left alone.
+- Open question. The stored Westminster text follows thewestminsterstandard.org, which has several apparent typing errors, such as "enable and include us" for "incline us" in Larger Catechism 190, "is to preached" in 158, and "all others ways" in 142. In Shorter Catechism 37 and 38 it reads "until" and "raised up to glory", where two other editions read "till" and "raised up in glory". The page quotations of Shorter Catechism 37 and 38 and Larger Catechism 138 and 142 match those other editions and were left as they are.
