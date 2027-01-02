@@ -1316,6 +1316,16 @@ PAGES.extend([{'file': 'start-here.html',
   'toc': True}])
 # Further doctrines taught from the original 1647 Westminster Standards.
 PAGES.extend([
+    {"file": "doctrine-gods-decree.html", "content": "doctrine-gods-decree.html",
+     "title": "God's Decree", "full_title": "God's Decree · Gentle King",
+     "eyebrow": "Doctrine", "h1": "God's Decree",
+     "deck": "God planned everything that comes to pass, yet he isn't the author of sin, and our choices are real.", "description": "God planned everything that comes to pass, yet he isn't the author of sin, and our choices are real.",
+     "schema": "Article", "parent": "doctrine.html", "toc": True},
+    {"file": "doctrine-creation.html", "content": "doctrine-creation.html",
+     "title": "Creation", "full_title": "Creation · Gentle King",
+     "eyebrow": "Doctrine", "h1": "Creation",
+     "deck": "God made all things of nothing in six days, and made man in his own image. What that means for how you live.", "description": "God made all things of nothing in six days, and made man in his own image. What that means for how you live.",
+     "schema": "Article", "parent": "doctrine.html", "toc": True},
     {"file": "doctrine-providence.html", "content": "doctrine-providence.html",
      "title": "Providence", "full_title": "Providence · Gentle King",
      "eyebrow": "Doctrine", "h1": "Providence",
