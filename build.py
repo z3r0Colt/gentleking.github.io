@@ -657,7 +657,7 @@ OBJECTOR_PAGES = [
         ('The problem of evil, whether God is to blame, the conquest of Canaan, and slavery in'
          ' the Bible, answered with care for those who carry a grief of their own.'),
         ['The problem of evil'],
-        parent="apologetics.html", series="objector", close="apologetics-close",
+        parent="apologetics.html", series="objector", close="apologetics-evil-close",
     ),
     _child(
         'apologetics-morality.html',
