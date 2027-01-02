@@ -1335,3 +1335,9 @@ Every original section ID still resolves. The build, check.py, check_biblehelps.
 ## Depression, Illness, Death of a Child, and Loneliness, January 2027
 
 Repeated explanation was cut from these four Comfort pages, and the practical help moved higher. `comfort-depression.html` now gives the 988 line directly. `comfort-illness.html` gathers the questions about blame, sin, and lack of healing under "Is This My Fault?". `comfort-death-of-a-child.html` keeps the Confession's teaching on elect infants and what it doesn't tell us. `comfort-loneliness.html` puts the unsafe home warning first in the part for married readers. Every original section ID still resolves. verify_quoted_text.py flags Illness and Loneliness, where quotation blocks were removed. The other checks and the browser smoke test at three widths pass.
+
+## Work and Home, and the Arminianism guide, January 2027
+
+`comfort-work-and-home.html` now gives shelter, eviction, job loss, and basic needs as short steps, with the reflection on loss at the end. `guide-free-will.html` was over 6,000 words and is now two guides. The doctrinal answer stays there. The counsel on talking with a friend, overcorrection, modern forms, and pride moved to the new `guide-arminian-friend.html`. The old section IDs remain on the first page and link to the moved sections. Every quotation block was kept.
+
+Both pages and the new guide pass the build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, both JavaScript syntax checks, and the browser smoke test at three widths. verify_quoted_text.py flags them because two blocks changed order and some moved to the new page. A separate comparison found the full set of blocks unchanged.

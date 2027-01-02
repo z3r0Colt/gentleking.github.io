@@ -985,9 +985,13 @@ GUIDE_PAGES = [
            'The difference between heresy, serious error, and disagreement among the faithful, the truths that mark the line, and how to respond.',
            ['How to Spot Real Heresy'], parent="guides.html", series='discern'),
     _child('guide-free-will.html', 'How to Answer Arminianism and Pelagianism', 'How to Answer Arminianism and Pelagianism · Free Will and Grace · Gentle King', 'Guide', 'How to Answer Arminianism and Pelagianism',
-           'Who makes the difference when a sinner is saved? Both views set out fairly, answered from Scripture, and how to talk with a brother who disagrees.',
-           'A Reformed answer to Arminianism and Pelagianism. Free will, election, the atonement, and grace from Scripture, and how to talk with an Arminian friend.',
+           'Who makes the difference when a sinner is saved? Both views set out fairly and answered from Scripture.',
+           'A Reformed answer to Arminianism and Pelagianism. Free will, election, the atonement, and effectual grace, tested by Scripture and the Westminster Confession.',
            ['Arminianism', 'Pelagianism', 'Free will', 'The doctrines of grace'], parent="guides.html", series='discern'),
+    _child('guide-arminian-friend.html', 'How to Talk With an Arminian Friend', 'How to Talk With an Arminian Friend · Gentle King', 'Guide', 'How to Talk With an Arminian Friend',
+           'How to begin, what to ask, whether he is your brother, and how to keep from pride and overcorrection.',
+           'How a Reformed Christian can talk with an Arminian friend. What to ask, whether he is a brother, and the dangers of hyper-Calvinism and pride.',
+           ['Arminianism', 'Christian disagreement'], parent="guides.html", series='discern'),
     _child('guide-new-revelation.html', 'How to Weigh “God Told Me”', 'How to Weigh “God Told Me” · Prophecy, Tongues, and Guidance · Gentle King', 'Guide', 'How to Weigh “God Told Me”',
            'God has spoken in his Son. How God guides you now, how to test a claimed word, and how to answer a friend kindly.',
            'Does God still speak today? The sufficiency of Scripture, prophecy and tongues, how God guides believers, and how to test a claimed word.',
@@ -1769,7 +1773,8 @@ def related_html(page):
     name = page["file"]
     choices = {
         "guide-bible-reading.html": ["guide-reading-scripture.html", "guide-meditation.html"],
-        "guide-free-will.html": ["doctrine-doctrines-of-grace.html", "guide-disagreeing.html"],
+        "guide-free-will.html": ["guide-arminian-friend.html", "doctrine-doctrines-of-grace.html"],
+        "guide-arminian-friend.html": ["guide-free-will.html", "guide-disagreeing.html"],
         "struggle.html": ["guide-repentance.html", "assurance-remaining-sin.html"],
         "gospel.html": ["guide-bible-reading.html", "guide-find-a-church.html"],
     }.get(name)
