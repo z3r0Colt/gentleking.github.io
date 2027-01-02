@@ -1319,3 +1319,9 @@ Three Westminster quotations were corrected to the wording at thewestminsterstan
 `guide-prayer.html` explained the Lord's Prayer twice and now does it once, line by line. `guide-church-membership.html` is arranged as why to join, how to join, what members owe, and what elders owe. `guide-marriage.html` has one section on conflict and counsel, and its section on the marriage bed now opens with 1 Corinthians 7:3-5. `comfort-marriage.html` puts help sooner and explains the grounds for divorce once. Safety guidance and crisis contacts remain on both marriage pages. Every original section ID still resolves.
 
 New quotations were compared by script with the KJV files and the original Westminster texts. The build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, both JavaScript syntax checks, and the browser smoke test at three widths pass. verify_quoted_text.py flags the three pages whose quotation blocks were added, removed, or shortened.
+
+## Money, Gambling, Fasting, and Meditation guides, January 2027
+
+`guide-money.html` had two debt plans and now has one, under "When Debt Has You Under". `guide-gambling.html` keeps its three reasons against gambling, the liberty questions, and the help for someone who can't stop. `guide-fasting.html` keeps its health cautions ahead of the steps. `guide-meditation.html` puts context first among its steps. Every original section ID still resolves. New quotations were compared by script with the KJV files and the original Westminster texts.
+
+The build, check.py, check_biblehelps.py, audit_site.py, check_foundations.py, both JavaScript syntax checks, and the browser smoke test at three widths pass. verify_quoted_text.py flags the Money and Gambling guides, where repeated quotation blocks were removed or shortened. In WLC 142 the source site prints "all others ways", an evident slip, and the guide keeps "all other ways".
