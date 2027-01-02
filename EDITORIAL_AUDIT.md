@@ -1357,3 +1357,11 @@ All checks pass, including the browser smoke test at three widths.
 ## God's Decree and Creation, January 2027
 
 Chapters 3 and 4 of the Confession now have their own pages, `doctrine-gods-decree.html` and `doctrine-creation.html`. The Creation page holds to six ordinary days, gives the reasons, and describes two other Reformed readings fairly. It treats a historical Adam as necessary to the gospel. The doctrine index, the Westminster Study Center, and the Providence page link to the new pages. Every quotation was compared by script with the KJV files and the original Westminster texts. All checks pass, including the browser smoke test at three widths.
+
+## Four objection pages, January 2027
+
+`apologetics-only-jesus.html`, `apologetics-morality.html`, `apologetics-election.html`, and `apologetics-christians.html` are about twice as long and answer the follow-up questions a reader is likely to have. The identical three-step endings are gone, and each page closes on its own subject. The page on hypocrites now speaks to readers who were harmed by Christians and sends them to the Safety page.
+
+Three historical statements were added and checked against published sources: the 1096 attacks on Jewish communities by crusaders, the 1800 Reformed Presbyterian ruling against slaveholders, and the share of Christians in Africa, Asia, and Latin America (Pew, 61 percent in the Global South in 2010). Every quotation was compared by script with the KJV files.
+
+All checks pass except verify_quoted_text.py, which flags the four pages because new quotation blocks were added. Every earlier block is still there.
