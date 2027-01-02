@@ -1371,3 +1371,9 @@ All checks pass except verify_quoted_text.py, which flags the four pages because
 `doctrine-church-and-worship.html` was one unbroken section of about 500 words. It now has six sections covering the visible and invisible church, whether a Christian needs the church, the means of grace, Christ's government, worship, and the church's imperfection and hope. The Shorter Catechism 88 quotation was corrected to the punctuation and capitals of the original text. Every quotation was compared by script with the KJV files and the 1647 Westminster texts.
 
 All checks pass except verify_quoted_text.py, which flags the page because quotation blocks were added and one was corrected.
+
+## Anxiety and panic, January 2027
+
+`comfort-anxiety.html` keeps its medical guidance and now gives someone in a panic attack a direct link to the immediate steps. New sections cover how to pray when afraid, what God has and hasn't promised, sleepless nights, and helping someone else. It says plainly that Christ tells his disciples not to worry, without treating every frightening symptom as sin. Readers afraid of a real threat are sent to the Safety page. The guidance on avoidance, treatment, and 988 was checked against the two National Institute of Mental Health guides linked on the page. Every quotation was compared by script with the KJV files.
+
+All checks pass except verify_quoted_text.py, which flags the page because two quotation blocks were added.
