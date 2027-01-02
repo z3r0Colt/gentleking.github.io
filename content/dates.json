@@ -234,6 +234,11 @@
     "modified": "2027-01-01T19:25:39+00:00",
     "published": "2026-09-17T00:07:53+00:00"
   },
+  "doctrine-creation.html": {
+    "hash": "ab9514194e4d4008",
+    "modified": "2027-01-02T03:23:58+00:00",
+    "published": "2026-09-17T00:07:53+00:00"
+  },
   "doctrine-doctrines-of-grace.html": {
     "hash": "47177ba48611dc7f",
     "modified": "2027-01-02T03:18:04+00:00",
@@ -259,6 +264,11 @@
     "modified": "2027-01-01T19:15:39+00:00",
     "published": "2026-09-17T00:07:53+00:00"
   },
+  "doctrine-gods-decree.html": {
+    "hash": "4547ebe6271761f8",
+    "modified": "2027-01-02T03:23:58+00:00",
+    "published": "2026-09-17T00:07:53+00:00"
+  },
   "doctrine-justification.html": {
     "hash": "303cd6d0beb718de",
     "modified": "2026-10-31T17:00:08+00:00",
@@ -280,8 +290,8 @@
     "published": "2026-09-17T00:07:53+00:00"
   },
   "doctrine-providence.html": {
-    "hash": "42062b917499cef1",
-    "modified": "2026-10-31T17:00:08+00:00",
+    "hash": "1dd1698eb8ddd903",
+    "modified": "2027-01-02T03:23:58+00:00",
     "published": "2026-09-17T00:07:53+00:00"
   },
   "doctrine-sanctification.html": {
@@ -315,8 +325,8 @@
     "published": "2026-09-17T00:07:53+00:00"
   },
   "doctrine.html": {
-    "hash": "ad5248938466cd93",
-    "modified": "2027-01-02T03:18:04+00:00",
+    "hash": "583b9119f1e205e8",
+    "modified": "2027-01-02T03:23:58+00:00",
     "published": "2026-09-17T00:07:53+00:00"
   },
   "foundations.html": {
@@ -630,8 +640,8 @@
     "published": "2026-09-17T00:07:53+00:00"
   },
   "westminster-study.html": {
-    "hash": "f55c0e0cedf82db8",
-    "modified": "2027-01-02T03:18:04+00:00",
+    "hash": "e69960f5636e7a60",
+    "modified": "2027-01-02T03:23:58+00:00",
     "published": "2026-09-17T00:07:53+00:00"
   }
 }

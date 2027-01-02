@@ -1353,3 +1353,7 @@ The companion showed an HTML entity as code in its invitation box. The wording w
 Chapters 10 and 14 of the Confession had no page of their own. `doctrine-effectual-calling.html` and `doctrine-saving-faith.html` are new, and the doctrine index, the Westminster Study Center, and the Doctrines of Grace page link to them. Every quotation was compared by script with the KJV files and the original Westminster texts.
 
 All checks pass, including the browser smoke test at three widths.
+
+## God's Decree and Creation, January 2027
+
+Chapters 3 and 4 of the Confession now have their own pages, `doctrine-gods-decree.html` and `doctrine-creation.html`. The Creation page holds to six ordinary days, gives the reasons, and describes two other Reformed readings fairly. It treats a historical Adam as necessary to the gospel. The doctrine index, the Westminster Study Center, and the Providence page link to the new pages. Every quotation was compared by script with the KJV files and the original Westminster texts. All checks pass, including the browser smoke test at three widths.
