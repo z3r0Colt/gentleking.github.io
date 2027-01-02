@@ -1383,3 +1383,11 @@ All checks pass except verify_quoted_text.py, which flags the page because two q
 The pages on God's existence, the Bible, evil, hell, and the resurrection no longer share the same three-step ending. Each closes on its own subject, and the rest of each page is unchanged. The page on evil ends by speaking to a reader who is grieving and links to the Comfort and Safety pages. Every quotation was compared by script with the KJV files.
 
 All checks pass, including verify_quoted_text.py and the browser smoke test at three widths.
+
+## Final items from the wordiness and depth review, January 2027
+
+- `apologetics-evil.html` has its own closing block, `content/partials/apologetics-evil-close.html`. It still speaks of sin, repentance, and faith, but it no longer follows words to a grieving reader with the shared block's charge. The other objection pages keep the shared block.
+- Three sentences in `guide-work.html` and `guide-sex.html` that used the same "picture" line are reworded.
+- Two links, on `apologetics-morality.html` and `doctrine-gods-decree.html`, now carry the titles of the pages they open.
+
+All checks pass, including the browser smoke test at three widths.
