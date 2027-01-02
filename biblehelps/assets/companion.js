@@ -2,7 +2,7 @@
 
 'use strict';
 const $=(q,r=document)=>r.querySelector(q), $$=(q,r=document)=>[...r.querySelectorAll(q)];
-const dataResponse = await fetch('assets/content.json?v=9b8ff2ed1d');
+const dataResponse = await fetch('assets/content.json?v=22d459dedf');
 if (!dataResponse.ok) throw new Error('The companion content could not load.');
 const DATA = await dataResponse.json();
 const BIBLE = JSON.parse($('#bibleMetadata').textContent).map(book => ({...book, chapters:book.chapters.map(count=>Array(count).fill(''))}));
