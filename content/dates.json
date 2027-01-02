@@ -185,8 +185,8 @@
     "published": "2026-09-23T23:38:46+00:00"
   },
   "comfort-work-and-home.html": {
-    "hash": "7573ee0cb83e96ec",
-    "modified": "2026-10-31T17:00:08+00:00",
+    "hash": "d94225048fa1e874",
+    "modified": "2027-01-02T02:24:00+00:00",
     "published": "2026-09-23T23:38:46+00:00"
   },
   "comfort.html": {
@@ -329,6 +329,11 @@
     "modified": "2026-10-31T17:00:08+00:00",
     "published": "2026-10-08T05:36:35+00:00"
   },
+  "guide-arminian-friend.html": {
+    "hash": "af6c598266b2affa",
+    "modified": "2027-01-02T02:24:00+00:00",
+    "published": "2026-10-08T05:36:35+00:00"
+  },
   "guide-bible-reading.html": {
     "hash": "b22d60458d41d5e6",
     "modified": "2026-11-05T06:25:47+00:00",
@@ -395,8 +400,8 @@
     "published": "2026-10-08T05:36:35+00:00"
   },
   "guide-free-will.html": {
-    "hash": "efd16dff07678e8a",
-    "modified": "2027-01-01T19:15:14+00:00",
+    "hash": "4fda3015eeb8bee7",
+    "modified": "2027-01-02T02:24:00+00:00",
     "published": "2026-10-08T05:36:35+00:00"
   },
   "guide-gambling.html": {
@@ -530,8 +535,8 @@
     "published": "2026-10-08T05:36:35+00:00"
   },
   "guides.html": {
-    "hash": "4020fdf8ddc5eb92",
-    "modified": "2027-01-02T02:07:56+00:00",
+    "hash": "e19b913b2dc17532",
+    "modified": "2027-01-02T02:24:37+00:00",
     "published": "2026-10-08T05:36:35+00:00"
   },
   "help.html": {
