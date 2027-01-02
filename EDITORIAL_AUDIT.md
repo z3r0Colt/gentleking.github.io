@@ -1404,3 +1404,12 @@ Every blockquote and every inline Scripture or Westminster reference in `content
 - Six plain typing errors in the Larger Catechism text are corrected, on the Larger Catechism page and in Bible Reading Helps. They were checked against the site owner's copy of the 1647 Standards (Puritan Publications, 2011) and, where the scans could be read, printings from 1773 to 1877. The corrections are "At the day of judgment" in 89 and 90, "all other ways" in 142, "is to be preached" in 158, "As the body and blood" in 170, and "incline us" in 190.
 - In Shorter Catechism 37 and 38, thewestminsterstandard.org reads "until" and "raised up to glory". The owner's copy and the old printings that could be read have "till" and "raised up in glory". With the site owner's approval, the Shorter Catechism page and Bible Reading Helps now follow the older wording, which the quotations on other pages already had. This is a deliberate departure from that site.
 - Other variant wording that still makes sense was left as the source gives it. The quotation of Larger Catechism 138 on `guide-sex.html` follows the older wording.
+
+## Owen, Sibbes, and Calvin, January 2027
+
+Every line on the site and in Bible Reading Helps that reports what John Owen, Richard Sibbes, or John Calvin said was checked against the text of their works. The sources were Owen's Of the Mortification of Sin and his Exercitations on Hebrews, Sibbes's The Bruised Reed, and Calvin's Institutes, commentaries, and letters, in English editions at CCEL and archive.org. The Bunyan lines on `struggle.html` from Grace Abounding were checked too. The quoted words are accurate, and four summaries were tightened.
+
+- `struggle.html` said Owen knew his counsel could sound unkind. Owen answers an objection there, so it now says he knew people would object.
+- `struggle.html` said sin should be hated "not only because it shames you". Owen's words are "not only as galling or disquieting", so it now says "troubles you".
+- `guide-birth-control.html` credited an argument from Deuteronomy 25 to a group that included Calvin. His comment on Genesis 38 as translated doesn't make it, so the sentence now says "Some note".
+- The Hosea help said Calvin read the marriage as a vision. On Hosea 1 he says it is probable that no vision was given, and that Hosea told the account as a representation to teach the people. The help now says so.
