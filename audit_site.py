@@ -61,7 +61,8 @@ def main():
     if total_bible < 200 or total_westminster < 30:
         invalid.append("Too few references linked. Inspect the citation linker.")
     for path in ["doctrine-providence.html", "doctrine-union-with-christ.html", "doctrine-adoption.html",
-                 "doctrine-sanctification.html", "doctrine-church-government.html"]:
+                 "doctrine-sanctification.html", "doctrine-church-government.html",
+                 "doctrine-effectual-calling.html", "doctrine-saving-faith.html"]:
         if not (ROOT / path).is_file():
             invalid.append("Missing new doctrine article: " + path)
         if f'href="{path}"' not in (ROOT / "doctrine.html").read_text(encoding="utf-8"):

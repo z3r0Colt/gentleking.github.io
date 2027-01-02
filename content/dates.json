@@ -235,8 +235,13 @@
     "published": "2026-09-17T00:07:53+00:00"
   },
   "doctrine-doctrines-of-grace.html": {
-    "hash": "887e1741d979c61c",
-    "modified": "2027-01-01T19:15:39+00:00",
+    "hash": "47177ba48611dc7f",
+    "modified": "2027-01-02T03:18:04+00:00",
+    "published": "2026-09-17T00:07:53+00:00"
+  },
+  "doctrine-effectual-calling.html": {
+    "hash": "26149d29d7db0fbc",
+    "modified": "2027-01-02T03:18:04+00:00",
     "published": "2026-09-17T00:07:53+00:00"
   },
   "doctrine-fall-and-sin.html": {
@@ -284,6 +289,11 @@
     "modified": "2026-10-31T17:00:08+00:00",
     "published": "2026-09-17T00:07:53+00:00"
   },
+  "doctrine-saving-faith.html": {
+    "hash": "0d8f156c093bfacb",
+    "modified": "2027-01-02T03:18:04+00:00",
+    "published": "2026-09-17T00:07:53+00:00"
+  },
   "doctrine-scripture.html": {
     "hash": "2ab9f522d11cb64e",
     "modified": "2027-01-01T19:15:14+00:00",
@@ -305,8 +315,8 @@
     "published": "2026-09-17T00:07:53+00:00"
   },
   "doctrine.html": {
-    "hash": "af94b305dd57c08a",
-    "modified": "2026-10-29T17:51:20+00:00",
+    "hash": "ad5248938466cd93",
+    "modified": "2027-01-02T03:18:04+00:00",
     "published": "2026-09-17T00:07:53+00:00"
   },
   "foundations.html": {
@@ -620,8 +630,8 @@
     "published": "2026-09-17T00:07:53+00:00"
   },
   "westminster-study.html": {
-    "hash": "6c9ccb523fb25c98",
-    "modified": "2026-10-31T17:00:08+00:00",
+    "hash": "f55c0e0cedf82db8",
+    "modified": "2027-01-02T03:18:04+00:00",
     "published": "2026-09-17T00:07:53+00:00"
   }
 }
