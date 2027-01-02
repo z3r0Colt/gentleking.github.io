@@ -1413,3 +1413,14 @@ Every line on the site and in Bible Reading Helps that reports what John Owen, R
 - `struggle.html` said sin should be hated "not only because it shames you". Owen's words are "not only as galling or disquieting", so it now says "troubles you".
 - `guide-birth-control.html` credited an argument from Deuteronomy 25 to a group that included Calvin. His comment on Genesis 38 as translated doesn't make it, so the sentence now says "Some note".
 - The Hosea help said Calvin read the marriage as a vision. On Hosea 1 he says it is probable that no vision was given, and that Hosea told the account as a representation to teach the people. The help now says so.
+
+## Other writers quoted on the site, January 2027
+
+Lines about other writers were checked against their works or close records. The quoted words are accurate, and the page summaries hold up apart from the two fixes below.
+
+- Checked in the sources are Simeon's talk with Wesley (preface to his Horae Homileticae, in Carus's Memoirs), Spurgeon on Calvinism and on Wesley (A Defence of Calvinism), Finney on revival and inherited depravity (Lectures on Revivals, Systematic Theology), Augustine's prayer and Pelagius's reaction (On the Gift of Perseverance 53), Charles Wesley's hymn, Luther on Galatians, Bunyan's Grace Abounding, Baxter on meditation, Hume on miracles, Tacitus Annals 15.44, Josephus Antiquities 20.9.1, and the Council of Trent, Session 6.
+- Whitefield's wish that Wesley preach his funeral sermon is confirmed by Tyerman's Life and Wesley's Journal.
+- `guide-arminian-friend.html` said Simeon wanted to "rejoice" in what the two men shared. His words are "cordially unite in those things wherein we agree", so the page now says "unite in the things they agreed on".
+- `guide-heresy.html` cited Trent's canon 24 for justification by faith alone. That canon concerns good works increasing justification, so the citation now sits with that sentence.
+- Only the title and date of Boyle's Christian Virtuoso were confirmed. Watson's A Christian on the Mount and Ehrman's 2012 book, which the site only names, were not opened.
+- The broad history of Arminius, Cassian, and Dort, and the end-times views credited to Edwards, Hodge, Warfield, Vos, and Berkhof, were read over but not traced to sources.
